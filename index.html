@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <title>NEON/ZERO</title>
+    </head>
+    <body>
+       <main id="boot-screen">
+        <h1>NEON/ZERO</h1>
+        <p id="status">SYSTEM INITIALIZATING.....</p>
+        <button id="enter-button">ENTER SYSTEM</button>
+       </main>
+       <main id="terminal-screen">
+        <header>
+            <h2>NEON/ZERO</h2>
+            <p>SYSTEM: ONLINE</p>
+        </header>
+        <section id="terminal">
+            <p>Welcome, ZERO.</p>
+            <p>Connection established.</p>
+            <p>Type <span>help</span> to see available commands.</p>
+            <div id="output"></div>
+            <div id="choice-box"></div>
+                <div class="input-line"></div>
+                    <span>&gt;</span>
+                    <input
+                        type="text"
+                        id="command-input"
+                        placeholder="Enter command..."
+                        autocomplete="off"
+                    />
+                    <div id="glitch-overlay"></div>
+        </section>
+       </main>
+    </body>
+</html>

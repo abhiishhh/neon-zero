@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #050505;
+    color: #00f7ff;
+    font-family: monospace;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 247, 255, 0.12) 0px,
+        rgba(0, 247, 255, 0.12) 1px,
+        transparent 0px,
+        transparent 3px,
+    );
+    pointer-events: none;
+    z-index: 999;
+}
+
+#boot-screen{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+h1{
+    font-size: 70px;
+    letter-spacing: 8px;
+}
+
+p{
+    font-size: 18px;
+    letter-spacing: 4px;
+}
+
+button{
+    padding: 14px 30px;
+    background: transparent;
+    color: #00f7ff;
+    border: 1px solid #00f7ff;
+    font-family: monospace;
+    font-size: 16px;
+    cursor: pointer;
+
+    box-shadow: 0 0 10px #00f7ff;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #00f7ff;
+    color: #050505;
+    box-shadow: 0 0 25px #00f7ff;
+}
+
+#enter-button {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: 0.5s;
+}
+
+#terminal-screen{
+    display: none;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+#terminal-screen header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #00f7ff;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+#terminal-screen header h2{
+    letter-spacing: 4px;
+}
+
+#terminal-screen header p {
+    color: #00ff88;
+    font-size: 12px;
+}
+
+#terminal {
+    border: 1px solid #00f7ff;
+    padding: 25px;
+    min-height: 350px;
+}
+
+#terminal p {
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+#terminal span {
+    color: #ff00ff;
+}
+
+.input-line {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+#command-input {
+   background: transparent;
+   border: none;
+   outline: none;
+
+   color: #00f7ff;
+    font-family: monospace;
+    font-size: 16px;
+
+    width: 100%;
+}
+
+#glitch-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    z-index: 9999;
+    background: 
+    repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        rgba(255, 255, 255, 0.04) 4px,
+    );
+}
+
+#glitch-overlay.active {
+    animation: screenGlitch 0.45s steps(2);
+}
+
+@keyframes screenGlitch {
+    0% {
+        opacity: 0;
+        transform: translate(0);
+    }
+    20% {
+        opacity: 0;
+        transform: translate(-3px, 2px);
+    }
+    40% {
+        opacity: 0;
+        transform: translate(3px, -1px);
+    }
+    60% {
+        opacity: 0;
+        transform: translate(-2px, 1px);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(0);
+    }
+}
+
+#choicebox {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.choice-button {
+    background: transparent;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    padding: 8px 16px;
+    font-family: monospace;
+    cursor: pointer;
+}
+
+.choice-button:hover {
+    background-color: #00ffcc;
+    color: #000;
+}
+
+.terminal-line {
+    overflow: hidden;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    animation: terminalfade 0.3s ease-in;
+}
+
+@keyframes terminalfade {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#command-input {
+    caret-color: #00ff88;
+}
