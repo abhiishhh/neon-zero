@@ -2,9 +2,11 @@
 
 > A mysterious interactive horror experience.
 
-**NEON/ZERO** is a terminal-style horror and mystery website built using HTML, CSS, and JavaScript. Explore mysterious files, uncover hidden messages, investigate strange events, and discover the truth behind ZERO.
+**NEON/ZERO** is a terminal-style horror and mystery website built using HTML, CSS, and JavaScript. Explore mysterious files, uncover hidden messages, investigate strange events, and discover the truth behind ZERO. and many more u can recive mysterious file from anyone like and decrypt it 
 
-## ✨ Features
+(sorry for gramatical mistake)
+
+## Features
 
 - Interactive terminal interface
 - Command-based navigation
@@ -15,13 +17,13 @@
 - Dynamic story progression
 - Dark neon-inspired UI
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 NEON-ZERO/
